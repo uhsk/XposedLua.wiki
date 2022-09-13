@@ -18,7 +18,7 @@
 
 ```lua
 function handleLoadPackage(loadPackageParam)
-    XposedHelpers.findAndHookMethod('android.app.Application.Application', loadPackageParam.classLoader, 'onCreate', {
+    XposedHelpers.findAndHookMethod('android.app.Application', loadPackageParam.classLoader, 'onCreate', {
         beforeHookedMethod = function(methodHookParam)
             XposedBridge.log('xposed lua hook beforeHookedMethod: ' .. methodHookParam.thisObject)
         end,
