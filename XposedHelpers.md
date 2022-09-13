@@ -1,6 +1,6 @@
 ### :speech_balloon: 说明
 
-Lua脚本中的`XposedHelpers`对象支持。
+Lua脚本中的`XposedHelpers`对象支持。支持的API请参阅：[XposedHelpersLib.kt](https://github.com/uhsk/XposedLua/blob/develop/app/src/main/java/io/github/uhsk/lua/lib/XposedHelpersLib.kt#L43-L95)
 
 ### :mag: 参阅
 
