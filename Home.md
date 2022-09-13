@@ -27,6 +27,7 @@ function handleLoadPackage(loadPackageParam)
         end
     })
 end
+
 ```
 
 > 根据Xposed的特性，需要重新启动App
